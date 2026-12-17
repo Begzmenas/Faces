@@ -1,0 +1,17 @@
+
+# Standardize text file line endings
+* text=auto eol=lf
+
+# Windows scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.exe binary
+*.onnx binary
+*.task binary
+*.safetensors binary

@@ -1,0 +1,40 @@
+# Distribution allowlist. Everything else is local by default, including
+# venv, .studio, models, .deepface, reports, exports, SQLite sidecars,
+# trusted devices, media, logs, backups, audit, builds and IDE settings.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/THIRD_PARTY.md
+!/requirements.txt
+!/requirements-security.txt
+!/requirements-build.txt
+!/pyproject.toml
+!/windows.lock
+!/models.json
+!/database_schema.sql
+!/version_info.txt
+!/Launch.spec
+!/FaceAttributeStudio.exe
+!/Launcher.py
+!/ai_service.py
+!/analysis.py
+!/database.py
+!/gui.py
+!/reporting.py
+!/results_viewer.py
+!/security.py
+!/setup_models.py
+!/ui_theme.py
+!/vision_models.py
+!/tests/
+/tests/*
+!/tests/test_*.py
+!/tests/gui_smoke.py
+!/tests/model_smoke.py
+!/notices/
+/notices/*
+!/notices/Python.txt
+!/notices/PyInstaller.txt
+!/notices/OpenSSL.txt
+!/notices/Tk.txt

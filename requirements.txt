@@ -1,0 +1,22 @@
+# Tested on Windows x64 with Python 3.12. Python 3.11 is not required.
+# Runtime and model setup only. Ollama/Qwen is optional and installed separately.
+PyQt6>=6.6
+numpy>=1.26
+# DeepFace and MediaPipe require different OpenCV distributions sharing cv2.
+# Keep their wheel versions identical; do not add a headless OpenCV wheel.
+opencv-python==4.13.0.92
+opencv-contrib-python==4.13.0.92
+mediapipe>=0.10.30
+deepface[tensorflow]>=0.0.101
+# DeepFace uses legacy Keras. Keep TensorFlow and tf-keras on the same minor.
+tensorflow>=2.21,<2.22
+tf-keras>=2.21,<2.22
+torch>=2.4
+torchvision
+transformers>=4.38
+safetensors>=0.4
+Pillow>=10
+requests>=2.31
+pyotp>=2.12.4
+qrcode>=8.2
+-r requirements-security.txt

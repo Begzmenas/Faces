@@ -1,0 +1,14 @@
+VSVersionInfo(
+    ffi=FixedFileInfo(filevers=(1,0,0,0), prodvers=(1,0,0,0), mask=63, flags=0,
+                      OS=0x40004, fileType=1, subtype=0, date=(0,0)),
+    kids=[
+        StringFileInfo([StringTable('040904B0', [
+            StringStruct('FileDescription', 'Face Attribute Studio Setup and Launcher'),
+            StringStruct('FileVersion', '1.0.0'),
+            StringStruct('OriginalFilename', 'FaceAttributeStudio.exe'),
+            StringStruct('ProductName', 'Face Attribute Studio'),
+            StringStruct('ProductVersion', '1.0.0')
+        ])]),
+        VarFileInfo([VarStruct('Translation', [1033,1200])])
+    ]
+)

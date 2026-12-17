@@ -1,0 +1,38 @@
+{
+  "face_detection_yunet_2023mar.onnx": [
+    232589,
+    "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+  ],
+  "face_landmarker.task": [
+    3758596,
+    "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff"
+  ],
+  "config.json": [
+    874,
+    "7ef0764f75bfbc69556b0c7c7172b8ac12977f91215028583e120f36843888f1"
+  ],
+  "model.safetensors": [
+    343236280,
+    "966861f4b26a4a45abf67ce6a9c22c7baca0d4ea2b29e4ae42eb0b4311d45e7c"
+  ],
+  "preprocessor_config.json": [
+    325,
+    "a34861a24e781942424ad790b82bc99348404a2e64ea882de88c40905851698d"
+  ],
+  "age_model_weights.h5": [
+    538771776,
+    "0aeff75734bfe794113756d2bfd0ac823d51e9422c8961125b570871d3c2b114"
+  ],
+  "facenet512_weights.h5": [
+    94955648,
+    "3f76b5117a9ca574d536af8199e6720089eb4ad3dc7e93534496d88265de864f"
+  ],
+  "facial_expression_model_weights.h5": [
+    5977392,
+    "e8e8851d3fa05c001b1c27fd8841dfe08d7f82bb786a53ad8776725b7a1e824c"
+  ],
+  "gender_model_weights.h5": [
+    537149760,
+    "45513ce5678549112d25ab85b1926fb65986507d49c674a3d04b2ba70dba2eb5"
+  ]
+}
